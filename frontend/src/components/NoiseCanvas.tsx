@@ -387,7 +387,7 @@ export default function NoiseCanvas() {
       <Canvas
         orthographic
         camera={{ position: [0, 0, 10], near: 0.1, far: 100 }}
-        dpr={[1, 1.75]}
+        dpr={[1, 1.25]}
         gl={{ antialias: false, alpha: true, powerPreference: "high-performance" }}
       >
         <Particles count={count} />

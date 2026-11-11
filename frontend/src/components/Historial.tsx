@@ -110,11 +110,13 @@ export function Historial() {
           const ab = row.querySelector("[data-bar-after]");
           const ratio = Number(row.dataset.ratio ?? 1);
           const tl = gsap.timeline({
-            scrollTrigger: { trigger: row, start: "top 88%", end: "top 48%", scrub: 0.5 },
+            scrollTrigger: { trigger: row, start: "top 90%", end: "top 62%", scrub: 0.4 },
           });
+          // La cifra se asienta en el primer 60 % del recorrido: así, cuando la fila está a media pantalla
+          // ya muestra el dato real y no un número «ruidoso» que parezca un error.
           tl.to(
             proxy,
-            { p: 1, duration: 1, ease: "none", onUpdate: () => paintNumbers(row, proxy.p) },
+            { p: 1, duration: 1, ease: "none", onUpdate: () => paintNumbers(row, Math.min(1, proxy.p / 0.6)) },
             0,
           );
           if (bb) tl.fromTo(bb, { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "none" }, 0);

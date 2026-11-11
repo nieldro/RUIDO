@@ -243,13 +243,12 @@ export function Modelo() {
           scrollTrigger: { trigger: "[data-fx=title]", start: "top 88%", toggleActions: "play none none none" },
         });
 
-        // Las tarjetas llegan rotadas y se enderezan con el scroll.
-        gsap.utils.toArray<HTMLElement>("[data-card]").forEach((card, i) => {
+        // Las tarjetas suben y se aclaran con el scroll. Sin rotación: girar una tarjeta entera con todo su
+        // texto obliga a re-rasterizarlo en cada fotograma (se veía borroso y se trababa).
+        gsap.utils.toArray<HTMLElement>("[data-card]").forEach((card) => {
           gsap.from(card, {
             opacity: 0,
-            y: 70,
-            rotate: i % 2 ? 2.4 : -2.4,
-            transformOrigin: "50% 100%",
+            y: 56,
             ease: "none",
             scrollTrigger: { trigger: card, start: "top 94%", end: "top 58%", scrub: 0.5 },
           });

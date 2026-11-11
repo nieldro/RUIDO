@@ -163,6 +163,9 @@
 
   .h-section {
     font-size: clamp(3.25rem, 11vw, 10rem);
+    /* La inclinación por velocidad de scroll mueve este texto enorme en cada fotograma: con su propia capa
+       se rasteriza una vez y la GPU solo lo transforma, en vez de repintarlo. */
+    will-change: transform;
   }
 
   .container-x {
@@ -209,6 +212,7 @@
 .marquee-text {
   color: transparent;
   -webkit-text-stroke: 1px rgb(143 138 128 / 0.85);
+  will-change: transform;
 }
 
 /* Las secciones son el ancla de su línea de acento. */
@@ -328,7 +332,9 @@ main {
   z-index: 1;
 }
 .hero-scan::before {
-  inset: -50%;
+  /* El grano solo se desplaza ±3 %: con -8 % de margen sobra, y la capa pesa 4× menos que con -50 %. */
+  inset: -8%;
+  will-change: transform;
   opacity: 0.07;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation: grain 900ms steps(6) infinite;
