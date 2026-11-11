@@ -41,6 +41,11 @@ class Settings(BaseSettings):
     github_token: str = ""
     github_webhook_secret: str = ""
     github_topic: str = "portfolio"
+    # Sin GITHUB_TOKEN: lee la API REST publica y la pagina publica de contribuciones (solo datos
+    # publicos; 60 peticiones/hora por IP bastan con el cache de una hora).
+    github_public: bool = False
+    # Repos extra, ademas de los que llevan el topic (nombres separados por coma, en el orden que se quiera).
+    github_featured: str = ""
     enable_scheduler: bool = True
     repos_refresh_seconds: int = 3600
     contributions_ttl_seconds: int = 3600
@@ -65,6 +70,10 @@ class Settings(BaseSettings):
     @property
     def origins(self) -> list[str]:
         return [o.strip().rstrip("/") for o in self.allowed_origins.split(",") if o.strip()]
+
+    @property
+    def featured(self) -> list[str]:
+        return [n.strip() for n in self.github_featured.split(",") if n.strip()]
 
     @property
     def sqlalchemy_url(self) -> str:

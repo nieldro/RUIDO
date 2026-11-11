@@ -44,7 +44,9 @@ def create_app(
     http = httpx.AsyncClient(transport=http_transport, timeout=10.0)
 
     github_service = GitHubService(
-        GitHubClient(settings.github_token, settings.github_user, http), engine, settings
+        GitHubClient(settings.github_token, settings.github_user, http, public=settings.github_public),
+        engine,
+        settings,
     )
     if llm_provider is None:
         llm_provider = (

@@ -85,7 +85,7 @@ Otros ajustes (con valores razonables): `CONTRIBUTIONS_TTL_SECONDS`, `STATS_CACH
 
 | Método y ruta | Descripción |
 |---|---|
-| `GET /api/health` | `{"ok": true}` |
+| `GET /api/health` | `{"ok": true, "chat": <bool>}` (`chat` = hay un modelo de lenguaje conectado) |
 | `POST /api/visit` | Crea una sesión. País desde `x-vercel-ip-country` o `cf-ipcountry`; dispositivo (`mobile`/`tablet`/`desktop`) desde el user-agent. Devuelve `{"session_id"}`. |
 | `POST /api/event` | `{session_id, section, depth}`. `section` ∈ `ruido, limpieza, historial, modelo, archivo, pipeline, servicios, senal`; `depth` 0-100. 422 si no valida, 404 si la sesión no existe. |
 | `GET /api/stats` | `visits_today` (día UTC), `visits_total`, `countries`, `scroll_depth` (promedio de la profundidad **máxima** por sesión en cada sección). Caché de 15 s. |
