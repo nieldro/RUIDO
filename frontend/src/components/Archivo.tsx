@@ -34,7 +34,8 @@ function RepoCard({ repo, nf, index }: { repo: Repo; nf: Intl.NumberFormat; inde
       <div className="flex flex-1 flex-col gap-5 p-5 sm:p-6">
         <div>
           <h3 className="display text-[clamp(1.75rem,3vw,2.5rem)] [overflow-wrap:anywhere]">{repo.name}</h3>
-          <p className="mt-2 text-sm text-fg2 [overflow-wrap:anywhere]">{repo.description ?? a.noDesc}</p>
+          {/* Sin descripción en GitHub no se pone un «Sin descripción.» de relleno: la ficha se ve completa sin él. */}
+          {repo.description && <p className="mt-2 text-sm text-fg2 [overflow-wrap:anywhere]">{repo.description}</p>}
         </div>
 
         {langs.length > 0 && (

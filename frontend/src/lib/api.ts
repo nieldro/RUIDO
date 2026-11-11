@@ -83,6 +83,7 @@ export const api = {
       body: JSON.stringify({ session_id, section, depth }),
       keepalive: true,
     }),
+  health: () => request<{ ok: boolean; chat?: boolean }>("/api/health"),
   stats: () => request<Stats>("/api/stats"),
   repos: () => request<ReposResponse>("/api/repos"),
   contributions: () => request<Contributions>("/api/contributions"),

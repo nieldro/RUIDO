@@ -20,6 +20,8 @@ export type Job = {
   metrics: Metric[];
 };
 
+export const DB_NAME = process.env.NEXT_PUBLIC_DB_NAME ?? "PostgreSQL";
+
 export const es = {
   meta: {
     title: "Daniel Páez · Analista de datos y desarrollador",
@@ -264,8 +266,8 @@ export const es = {
   },
   pipeline: {
     title: "Tú eres el dataset",
-    text: "Este sitio es un pipeline real: tu visita viaja del navegador a una API en FastAPI, se guarda en PostgreSQL y aparece abajo.",
-    nodes: ["Navegador", "FastAPI", "PostgreSQL", "Panel"],
+    text: `Este sitio es un pipeline real: tu visita viaja del navegador a una API en FastAPI, se guarda en ${DB_NAME} y aparece abajo.`,
+    nodes: ["Navegador", "FastAPI", DB_NAME, "Panel"],
     panelTitle: "Panel en vivo",
     visits: "Visitas de hoy",
     countries: "Países",
@@ -281,6 +283,7 @@ export const es = {
     chatPlaceholder: "Ej.: ¿Qué hiciste en VISE?",
     chatSend: "Preguntar",
     chatSoon: "El chat se activa cuando el backend esté en línea.",
+    chatNoModel: "El chat aún no tiene un modelo de lenguaje conectado. Mientras tanto, escríbeme directo.",
     chatLabel: "Pregunta sobre mi experiencia",
     chatThinking: "Pensando...",
     chatLimit: "Llegaste al límite de preguntas por hora. Vuelve más tarde.",

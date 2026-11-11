@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: ["og.png"],
   },
-  robots: { index: true, follow: true },
+  robots: process.env.NEXT_PUBLIC_NOINDEX === "1" ? { index: false, follow: false } : { index: true, follow: true },
 };
 
 export const viewport: Viewport = {

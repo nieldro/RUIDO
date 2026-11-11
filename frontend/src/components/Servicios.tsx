@@ -208,8 +208,9 @@ function QuoteForm({
       lang: locale,
     };
 
-    // Sin backend, el formulario sigue siendo útil: abre el correo con todo ya escrito.
-    if (!apiEnabled) {
+    // Abre el correo con todo ya escrito. Se usa sin backend y también cuando el backend guardó la solicitud
+    // pero no tiene a quién avisar (sin flujo de n8n): así el mensaje sí le llega a Daniel.
+    const openMail = () => {
       const subject = `${locale === "es" ? "Cotización" : "Quote"}: ${chosenName || service}`;
       const body = [
         `${s.fService}: ${chosenName || service}`,
@@ -222,6 +223,9 @@ function QuoteForm({
         .join("\n");
       window.location.href = `mailto:${t.senal.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       setStatus("mail");
+    };
+    if (!apiEnabled) {
+      openMail();
       return;
     }
 
@@ -233,7 +237,12 @@ function QuoteForm({
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(String(res.status));
-      setStatus("ok");
+      const out: { notified?: boolean } = await res.json().catch(() => ({}));
+      if (out.notified === false) {
+        openMail();
+      } else {
+        setStatus("ok");
+      }
       form.reset();
     } catch {
       setStatus("error");

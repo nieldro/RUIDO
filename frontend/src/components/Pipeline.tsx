@@ -116,9 +116,13 @@ function logText(line: StreamLine, p: { logVisit: string; logScroll: string; nav
   return `${p.logScroll} · ${i >= 0 ? p.nav[i] : line.section} · ${line.depth}%`;
 }
 
-function AskCv() {
+function AskCv({ near }: { near: boolean }) {
   const { t } = useLocale();
   const p = t.pipeline;
+  // El backend dice si hay un modelo conectado: así no se ofrece un chat que responde "no disponible".
+  const health = useApiResource(api.health, 0, near);
+  const noModel = health.data?.chat === false;
+  const off = !apiEnabled || noModel;
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
   const [turns, setTurns] = useState<{ q: string; a: string; err?: boolean }[]>([]);
@@ -174,21 +178,21 @@ function AskCv() {
           value={q}
           maxLength={500}
           onChange={(e) => setQ(e.target.value)}
-          disabled={!apiEnabled}
+          disabled={off}
           placeholder={p.chatPlaceholder}
           className="min-h-11 flex-1 border border-line2 bg-bg px-3 disabled:opacity-60"
         />
         <button
           type="submit"
-          disabled={!apiEnabled || busy || !q.trim()}
+          disabled={off || busy || !q.trim()}
           className="min-h-11 bg-acid px-5 font-bold text-bg transition-[background-color,transform] duration-150 ease-[var(--ease-out)] active:scale-[0.97] disabled:bg-line2 disabled:text-mute"
         >
           {busy ? p.chatThinking : p.chatSend}
         </button>
       </div>
-      {!apiEnabled && (
+      {off && (
         <p id="chat-note" className="mt-3 text-xs text-mute">
-          {p.chatSoon}
+          {noModel ? p.chatNoModel : p.chatSoon}
         </p>
       )}
     </form>
@@ -219,7 +223,7 @@ export function Pipeline() {
           ease: "expo.out",
           scrollTrigger: { trigger: "[data-fx=intro]", start: "top 88%", toggleActions: "play none none none" },
         });
-        // Un pulso de acento recorre los nodos (Navegador → FastAPI → PostgreSQL → Panel) mientras están a la vista.
+        // Un pulso de acento recorre los nodos (Navegador → FastAPI → base de datos → Panel) mientras están a la vista.
         const pulse = gsap.timeline({
           repeat: -1,
           repeatDelay: 1.4,
@@ -344,7 +348,7 @@ export function Pipeline() {
                 ))}
               </ul>
             </div>
-            <AskCv />
+            <AskCv near={near} />
           </div>
         </div>
 

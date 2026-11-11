@@ -1,5 +1,5 @@
 // English dictionary. Same shape as es.ts (Dict). Facts come only from Daniel's CV.
-import type { Dict, Job } from "./es";
+import { DB_NAME, type Dict, type Job } from "./es";
 
 export const en: Dict = {
   meta: {
@@ -245,8 +245,8 @@ export const en: Dict = {
   },
   pipeline: {
     title: "You are the dataset",
-    text: "This site is a real pipeline: your visit travels from the browser to a FastAPI service, is stored in PostgreSQL and shows up below.",
-    nodes: ["Browser", "FastAPI", "PostgreSQL", "Dashboard"],
+    text: `This site is a real pipeline: your visit travels from the browser to a FastAPI service, is stored in ${DB_NAME} and shows up below.`,
+    nodes: ["Browser", "FastAPI", DB_NAME, "Dashboard"],
     panelTitle: "Live dashboard",
     visits: "Visits today",
     countries: "Countries",
@@ -262,6 +262,7 @@ export const en: Dict = {
     chatPlaceholder: "E.g.: What did you do at VISE?",
     chatSend: "Ask",
     chatSoon: "The chat turns on when the backend is online.",
+    chatNoModel: "The chat doesn't have a language model connected yet. In the meantime, write to me directly.",
     chatLabel: "Question about my experience",
     chatThinking: "Thinking...",
     chatLimit: "You've reached the hourly question limit. Come back later.",
