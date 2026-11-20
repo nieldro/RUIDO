@@ -38,3 +38,8 @@ Dos cosas que conectan ambos lados:
 2. **Una sola instancia:** el rate limit, la caché de estadísticas y el stream SSE viven en memoria del proceso.
 
 Cuando el backend esté en línea, guarda su URL en la variable de repositorio `API_URL` y vuelve a lanzar el flujo de Pages (*Actions → Publicar en GitHub Pages → Run workflow*).
+
+## Servidor propio
+
+Para publicar en una máquina propia con nginx y systemd, en lugar de Pages, Vercel o Railway, ver
+[`despliegue-servidor-propio.md`](despliegue-servidor-propio.md) y las plantillas de [`deploy/`](../deploy/README.md).
