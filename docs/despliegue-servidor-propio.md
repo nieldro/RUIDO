@@ -89,3 +89,9 @@ servidor virtual y el certificado siguen vivos. No hace falta reinstalar nada:
 3. `pwsh deploy/scripts/verificar.ps1 -Dominio <DOMINIO>`.
 
 La base de datos no vive en esa carpeta; con `respaldar.sh` se guarda aparte.
+## Registros y privacidad
+
+- uvicorn corre con `--no-access-log`; la API guarda un HMAC de la IP con sal propia, nunca la IP.
+- nginx sí registra accesos (`<NOMBRE>-access.log`), con la IP que ve nginx. Si no se quieren, `access_log off;` en el servidor virtual.
+- Los nombres de los archivos de registro llevan el prefijo neutro `<NOMBRE>`, y logrotate los rota junto con los demás de nginx.
+- Cualquier cuenta con `sudo` puede leer `journalctl`, `/var/log/auth.log` y los archivos de systemd: ocultar un servicio no borra lo que el propio sistema registra, y no se debe intentar editar esos registros.
