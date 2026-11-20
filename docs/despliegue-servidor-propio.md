@@ -102,3 +102,16 @@ La base de datos no vive en esa carpeta; con `respaldar.sh` se guarda aparte.
 - Sin `GITHUB_TOKEN` hay menos cuota; con `GITHUB_PUBLIC=true` solo se leen datos públicos.
 - Si el repositorio tiene el despliegue de Vercel conectado a `main`, cada push a `main` publica también esa copia (sin backend propio).
 - `rotar-host.sh` y `respaldar.sh` se probaron por partes; conviene un ensayo con un nombre de prueba antes de usarlos en el sitio real.
+## Lista de comprobación
+
+- [ ] `https://<DOMINIO>/` responde 200 y trae `X-Robots-Tag: noindex`.
+- [ ] `/robots.txt` responde 200 y prohíbe todo.
+- [ ] `/api/health` devuelve `{"ok": true, "chat": ...}`.
+- [ ] Una ruta inexistente responde 404 con la página 404 del sitio.
+- [ ] `systemctl is-active <NOMBRE>-api <NOMBRE>-cert.timer` da `active` en ambos.
+- [ ] `sudo nginx -t` sin errores.
+- [ ] El certificado vence en más de 30 días (`openssl s_client -connect <DOMINIO>:443 -servername <DOMINIO> </dev/null | openssl x509 -noout -enddate`).
+- [ ] Hay un respaldo reciente de la base (`deploy/scripts/respaldar.sh`).
+- [ ] `git grep` en el repositorio no encuentra el dominio, el usuario ni rutas reales del servidor.
+
+`deploy/scripts/verificar.ps1` automatiza las cuatro primeras.
