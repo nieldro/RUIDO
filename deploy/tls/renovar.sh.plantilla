@@ -1,0 +1,8 @@
+#!/bin/bash
+# Renueva el certificado con lego (reto TLS-ALPN-01, útil cuando el 80 no está libre).
+# lego escucha en 127.0.0.1:8444 solo mientras dura el reto; el reparto de tráfico
+# debe enviar el ALPN "acme-tls/1" a ese puerto.
+set -e
+lego --path @ETC@/lego --accept-tos --email @CORREO@ --key-type ec256 \
+     --tls --tls.port 127.0.0.1:8444 -d @DOMINIO@ \
+     renew --days 30 --renew-hook @ETC@/instalar-cert.sh
