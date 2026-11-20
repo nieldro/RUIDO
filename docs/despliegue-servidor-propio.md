@@ -95,3 +95,10 @@ La base de datos no vive en esa carpeta; con `respaldar.sh` se guarda aparte.
 - nginx sí registra accesos (`<NOMBRE>-access.log`), con la IP que ve nginx. Si no se quieren, `access_log off;` en el servidor virtual.
 - Los nombres de los archivos de registro llevan el prefijo neutro `<NOMBRE>`, y logrotate los rota junto con los demás de nginx.
 - Cualquier cuenta con `sudo` puede leer `journalctl`, `/var/log/auth.log` y los archivos de systemd: ocultar un servicio no borra lo que el propio sistema registra, y no se debe intentar editar esos registros.
+## Límites conocidos
+
+- Con un reparto TCP por SNI delante de nginx, todo cliente IPv4 llega como `127.0.0.1`: los límites por hora son globales y el panel no muestra país.
+- El chat necesita `ANTHROPIC_API_KEY`; sin ella `/api/health` devuelve `chat: false` y la página lo muestra apagado.
+- Sin `GITHUB_TOKEN` hay menos cuota; con `GITHUB_PUBLIC=true` solo se leen datos públicos.
+- Si el repositorio tiene el despliegue de Vercel conectado a `main`, cada push a `main` publica también esa copia (sin backend propio).
+- `rotar-host.sh` y `respaldar.sh` se probaron por partes; conviene un ensayo con un nombre de prueba antes de usarlos en el sitio real.
