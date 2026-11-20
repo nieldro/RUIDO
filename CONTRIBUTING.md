@@ -28,3 +28,15 @@ El CI corre lo mismo. Si tocas el movimiento, comprueba también el sitio con `p
 - **Textos:** van en `frontend/src/content/es.ts` y `en.ts` con la misma forma. No dejes marcadores `[PLACEHOLDER]`.
 - **Commits:** mensajes en español, en presente y que digan qué cambia y por qué, p. ej. «ESLint: ignora las carpetas de compilación alternativas».
 - **Secretos:** nunca subas un `.env` real, tokens ni el CV con teléfono.
+
+## Probar los scripts de despliegue
+
+No hace falta un servidor para comprobar lo básico:
+
+```
+bash -n deploy/scripts/*.sh
+DOMINIO=sitio.example.org NOMBRE=pf APP=/srv/pf WWW=/var/www/pf USUARIO=deploy \
+  CORREO=yo@example.org PUERTO=8061 ETC=/etc/pf deploy/scripts/renderizar.sh /tmp/salida
+```
+
+`renderizar.sh` falla si queda algún marcador `@ASI@` sin valor. Nunca pongas en `deploy/` nombres, rutas ni direcciones reales.
