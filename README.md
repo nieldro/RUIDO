@@ -61,7 +61,7 @@ cd frontend && npm run lint && npm run typecheck && npm test   # 13 pruebas con 
 cd backend && python -m pytest                                  # 86 pruebas
 ```
 
-El CI corre lo mismo en cada push. Más detalle en [`docs/arquitectura.md`](docs/arquitectura.md), [`docs/despliegue.md`](docs/despliegue.md) y [`CONTRIBUTING.md`](CONTRIBUTING.md).
+El CI corre lo mismo en cada push. Más detalle en [`docs/arquitectura.md`](docs/arquitectura.md), [`docs/despliegue.md`](docs/despliegue.md), [`docs/despliegue-servidor-propio.md`](docs/despliegue-servidor-propio.md) (con las plantillas de [`deploy/`](deploy/README.md)) y [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Publicar
 
