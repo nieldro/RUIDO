@@ -2,3 +2,9 @@
 .impeccable/review/
 node_modules/
 .serve.log
+
+# Despliegue: paquete compilado, claves y salida de renderizar.sh
+/web.tgz
+*.pem
+*.key
+/salida/
