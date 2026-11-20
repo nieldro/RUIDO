@@ -1,0 +1,10 @@
+[Unit]
+Description=Revisar a diario si el certificado TLS necesita renovarse
+
+[Timer]
+OnCalendar=*-*-* 04:10
+RandomizedDelaySec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
