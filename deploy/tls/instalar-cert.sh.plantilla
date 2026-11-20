@@ -1,0 +1,5 @@
+#!/bin/bash
+# Gancho de lego: copia el certificado renovado donde nginx lo lee y recarga nginx.
+install -m 644 @ETC@/lego/certificates/@DOMINIO@.crt @ETC@/tls/fullchain.pem
+install -m 600 @ETC@/lego/certificates/@DOMINIO@.key @ETC@/tls/privkey.pem
+systemctl reload nginx
