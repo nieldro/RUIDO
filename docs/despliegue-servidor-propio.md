@@ -57,3 +57,14 @@ base que de verdad usa este despliegue. En Railway o Fly con PostgreSQL se compi
 
 Subir `backend/app` y `requirements.txt`, extraer en `<APP>/backend`, `chown` al usuario del servicio y
 `sudo systemctl restart <NOMBRE>-api`. Sin `--reload`, y con `--no-access-log` para que uvicorn no escriba IPs.
+## Ocultar el sitio
+
+«Escondido» aquí significa no aparecer en buscadores ni en listados, no ser secreto:
+- `X-Robots-Tag: noindex, nofollow, noarchive` en cada respuesta de nginx, además de `robots.txt` y `<meta name="robots">` (se compila con `NEXT_PUBLIC_NOINDEX=1`).
+- Un nombre de host que no se pueda adivinar (por ejemplo 10 caracteres aleatorios) y que no diga el proyecto.
+- Carpetas con nombres neutros; las que contienen la fuente y la base, con modo 700.
+- Ni el dominio, ni rutas, ni usuarios reales en el repositorio público: por eso `deploy/` solo trae plantillas.
+
+Los certificados de Let's Encrypt quedan en los registros públicos de transparencia con su nombre de
+host; un nombre aleatorio evita que alguien lo encuentre por el nombre del proyecto, no que lo vea quien
+mire esos registros.
