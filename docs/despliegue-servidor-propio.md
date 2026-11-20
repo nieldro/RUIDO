@@ -68,3 +68,14 @@ Subir `backend/app` y `requirements.txt`, extraer en `<APP>/backend`, `chown` al
 Los certificados de Let's Encrypt quedan en los registros públicos de transparencia con su nombre de
 host; un nombre aleatorio evita que alguien lo encuentre por el nombre del proyecto, no que lo vea quien
 mire esos registros.
+## Rotar el nombre de host
+
+Sirve para cambiar un nombre que ya se conoce. El orden importa y `deploy/scripts/rotar-host.sh` lo respeta:
+
+1. Respaldar el servidor virtual y `<ETC>`.
+2. Emitir el certificado del nombre nuevo **antes** de tocar nada; si falla, no se cambió nada.
+3. Cambiar `server_name`, las rutas de certificado, los scripts de renovación y `ALLOWED_ORIGINS`.
+4. `nginx -t`; si falla, restaurar el servidor virtual.
+5. Recargar nginx, reiniciar la API y recompilar el frontend con el nombre nuevo (`NEXT_PUBLIC_API_URL` queda incrustada en la compilación).
+
+El enlace viejo deja de funcionar: hay que avisar a quien lo tenga.
