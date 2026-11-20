@@ -2,6 +2,12 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). El proyecto no usa versiones numeradas: se agrupa por fecha.
 
+## 2026-11-20
+
+### Agregado
+- `deploy/`: plantillas (nginx, systemd, TLS, `.env`) y scripts para publicar en un servidor propio: renderizar, compilar, publicar, verificar, respaldar y rotar el nombre de host.
+- Guía `docs/despliegue-servidor-propio.md`: qué significa ocultar el sitio, recuperarlo si borran la carpeta servida, registros y privacidad, límites y lista de comprobación.
+- Pruebas de `/api/health` (cuatro casos).
 ## 2026-10-31
 
 ### Agregado
