@@ -8,6 +8,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 - `deploy/`: plantillas (nginx, systemd, TLS, `.env`) y scripts para publicar en un servidor propio: renderizar, compilar, publicar, verificar, respaldar y rotar el nombre de host.
 - Guía `docs/despliegue-servidor-propio.md`: qué significa ocultar el sitio, recuperarlo si borran la carpeta servida, registros y privacidad, límites y lista de comprobación.
 - Pruebas de `/api/health` (cuatro casos).
+### Cambiado
+- Backend: modo `GITHUB_PUBLIC` (sin token) y `GITHUB_FEATURED`; `/api/health` informa si el chat está disponible.
+- Frontend: textos que dicen la base de datos real del despliegue, chat apagado con una frase honesta, cotización que cae al correo si nadie la recibe, `noindex` opcional.
+- Animaciones más ligeras: tarjetas sin rotar, grano más pequeño, capas propias para títulos y cinta, canvas a dpr 1,25 y cifras que se asientan antes.
 ## 2026-10-31
 
 ### Agregado
