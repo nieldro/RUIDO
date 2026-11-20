@@ -6,3 +6,7 @@
 *.pdf binary
 *.ico binary
 *.woff2 binary
+
+# Scripts y plantillas que se ejecutan en Linux: siempre LF, aunque se editen en Windows.
+*.sh text eol=lf
+*.plantilla text eol=lf
