@@ -79,3 +79,13 @@ Sirve para cambiar un nombre que ya se conoce. El orden importa y `deploy/script
 5. Recargar nginx, reiniciar la API y recompilar el frontend con el nombre nuevo (`NEXT_PUBLIC_API_URL` queda incrustada en la compilación).
 
 El enlace viejo deja de funcionar: hay que avisar a quien lo tenga.
+## Si borran la carpeta servida
+
+Es lo que pasa cuando alguien limpia la carpeta que lee nginx: el sitio responde 404 pero la API, el
+servidor virtual y el certificado siguen vivos. No hace falta reinstalar nada:
+
+1. `pwsh deploy/scripts/compilar.ps1 -Dominio <DOMINIO>` (la fuente del frontend está en el repositorio).
+2. Subir `web.tgz` y correr `publicar.sh`.
+3. `pwsh deploy/scripts/verificar.ps1 -Dominio <DOMINIO>`.
+
+La base de datos no vive en esa carpeta; con `respaldar.sh` se guarda aparte.
