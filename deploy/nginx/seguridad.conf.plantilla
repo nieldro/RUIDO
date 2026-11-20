@@ -1,0 +1,6 @@
+# Fragmento opcional: endurece las respuestas del sitio estático.
+# Se incluye dentro del bloque server: include @ETC@/seguridad.conf;
+# La política deja pasar solo lo que el sitio usa (fuentes y API propias, imágenes locales y data:).
+add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()" always;
+add_header Cross-Origin-Opener-Policy "same-origin" always;
+add_header Content-Security-Policy "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://@DOMINIO@; font-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:" always;
