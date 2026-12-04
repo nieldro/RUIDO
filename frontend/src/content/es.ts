@@ -48,6 +48,7 @@ export const es = {
       "indicador inflado ×2.5 detectado",
       "filtro consumiendo 92% del tiempo",
       "homologación: 56%...",
+      "reportes críticos lentos −40%",
       "limpiando",
     ],
   },
