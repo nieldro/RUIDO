@@ -5,7 +5,7 @@ export const en: Dict = {
   meta: {
     title: "Daniel Páez · Data analyst and developer",
     description:
-      "Data analyst and developer in Bogotá. Python, SQL, Power BI and automation. I pull signal out of noise.",
+      "Data analyst and developer in Bogotá. Python, SQL, Power BI, cloud ETL, automation and applied AI. I pull signal out of noise.",
   },
   nav: {
     logo: "ALEJO.DATA",
