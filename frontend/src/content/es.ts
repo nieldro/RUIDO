@@ -62,7 +62,7 @@ export const es = {
       { name: "Python", tools: ["Pandas", "NumPy", "PySpark", "FastAPI", "scikit-learn", "openpyxl", "Selenium", "regex"] },
       {
         name: "SQL",
-        tools: ["SQL / T-SQL", "SQL Server", "Azure SQL", "MySQL", "CTEs", "Stored procedures"],
+        tools: ["SQL / T-SQL", "SQL Server", "Azure SQL", "MySQL", "Oracle", "Snowflake", "CTEs", "Stored procedures", "Índices"],
       },
       {
         name: "Power BI",
