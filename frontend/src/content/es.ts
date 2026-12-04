@@ -40,7 +40,7 @@ export const es = {
   hero: {
     name: "DANIEL PÁEZ",
     subtitle: "Analista de datos y desarrollador. Saco señal del ruido.",
-    stack: "Python · SQL · Power BI · Automatización",
+    stack: "Python · SQL · Power BI · Automatización · IA aplicada",
     place: "Bogotá, Colombia · disponible para trabajo remoto o híbrido",
     freelance: "También tomo proyectos freelance",
     logLabel: "Problemas reales que resolví",
