@@ -54,8 +54,8 @@ export const es = {
   limpieza: {
     title: "Ordeno el caos",
     bio: [
-      "Soy analista de datos y desarrollador en Bogotá. Llevo tres años convirtiendo fuentes desordenadas (ERP, bases de terceros, hojas de cálculo) en modelos y tableros en los que una operación puede confiar.",
-      "Trabajo el dato de punta a punta: lo extraigo con Python, lo modelo en SQL, lo muestro en Power BI y lo dejo corriendo solo. También diseño y construyo la interfaz; este sitio, con su propio backend, es parte de la prueba.",
+      "Soy analista de datos y desarrollador en Bogotá. Llevo casi tres años convirtiendo fuentes desordenadas (ERP, bases de terceros, hojas de cálculo) en modelos y tableros en los que una operación puede confiar. Estoy en los últimos semestres de Ingeniería de Sistemas.",
+      "Trabajo el dato de punta a punta: lo extraigo con Python, lo modelo en SQL, lo muestro en Power BI y lo dejo corriendo solo en un servidor Linux. También aplico IA en proyectos reales (un chatbot con Azure OpenAI, Claude y Claude Code) y construyo la interfaz; este sitio, con su propio backend, es parte de la prueba.",
     ],
     skillsLabel: "Herramientas por grupo",
     groups: [
