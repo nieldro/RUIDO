@@ -65,7 +65,14 @@ const PERSON = {
   email: "mailto:dapt.torres@gmail.com",
   address: { "@type": "PostalAddress", addressLocality: "Bogotá", addressCountry: "CO" },
   knowsLanguage: ["es", "en"],
-  knowsAbout: ["Python", "SQL", "Power BI", "PostgreSQL", "ETL", "Azure", "GCP", "AWS", "n8n"],
+  knowsAbout: [
+    "Python", "SQL", "Power BI", "Qlik Sense", "PostgreSQL", "ETL", "Azure", "Google Cloud", "AWS",
+    "n8n", "Power Platform", "Inteligencia artificial aplicada", "Seguridad de la información",
+  ],
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "Universidad Central" },
+    { "@type": "EducationalOrganization", name: "SENA" },
+  ],
   sameAs: ["https://www.linkedin.com/in/daniel-paez-torres", "https://github.com/nieldro"],
 };
 
