@@ -2,7 +2,7 @@
 
 ## Cómo reportar un problema
 
-Si encuentras una vulnerabilidad, **no abras un issue público**. Escribe a dapt.torres@gmail.com con:
+Si encuentras una vulnerabilidad, **no abras un issue público**. Escribe a dapt030304@gmail.com con:
 
 - qué encontraste y dónde (archivo, endpoint o sección del sitio),
 - cómo reproducirlo,
