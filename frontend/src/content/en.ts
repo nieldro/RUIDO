@@ -162,6 +162,7 @@ export const en: Dict = {
       { k: "Universidad Central", v: "B.Sc. in Systems Engineering · in progress, final semesters" },
       { k: "SENA", v: "ADSI Technologist · 2023" },
       { k: "Google", v: "Data Analytics · 2025" },
+      { k: "Security", v: "ISO/IEC 27001, fundamentals · certificate expected 11/2026" },
       { k: "In preparation", v: "PL-300 and AWS CLF-C02 · 2026" },
       { k: "Languages", v: "Spanish native · English B1" },
     ],
