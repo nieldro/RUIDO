@@ -19,7 +19,7 @@ export const en: Dict = {
   hero: {
     name: "DANIEL PÁEZ",
     subtitle: "Data analyst and developer. I pull signal out of noise.",
-    stack: "Python · SQL · Power BI · Automation",
+    stack: "Python · SQL · Power BI · Automation · Applied AI",
     place: "Bogotá, Colombia · available for remote or hybrid work",
     freelance: "I also take freelance projects",
     logLabel: "Real problems I solved",
