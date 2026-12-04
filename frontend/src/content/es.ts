@@ -241,7 +241,7 @@ export const es = {
     freelance: {
       file: "marketeros.freelance",
       title: "Freelance Marketeros",
-      text: "React, Google Analytics y SQL para medir el ROI, con Looker Studio.",
+      text: "Proyecto de dos meses (03/2025 – 05/2025): cruce de Google Analytics con SQL para medir el ROI y el tráfico por canal, y tableros en Looker Studio para vigilar las campañas en tiempo real.",
     },
 
   },
