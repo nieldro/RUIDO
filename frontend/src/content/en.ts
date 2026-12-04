@@ -64,7 +64,7 @@ export const en: Dict = {
       },
       {
         name: "Automation",
-        tools: ["n8n", "Power Automate", "Power Apps", "systemd"],
+        tools: ["n8n", "Make", "Power Automate", "Power Apps", "SharePoint Online", "Google Apps Script"],
       },
       { name: "AI", tools: ["Claude and Claude Code", "Azure OpenAI", "LangChain", "Prompt Flow", "GitHub Copilot", "ChatGPT"] },
       { name: "Development", tools: ["JavaScript", "React", "Node.js", "C# / .NET", "REST APIs", "Git and GitHub", "Google Analytics 4"] },
