@@ -47,12 +47,12 @@ Estudia los últimos semestres de Ingeniería de Sistemas y se forma en segurida
 - Freelance Marketeros (03/2025 – 05/2025, proyecto de dos meses): Google Analytics cruzado con SQL para medir ROI y tráfico por canal, y tableros en Looker Studio para monitorear campañas en tiempo real.
 
 ## Habilidades
-- Lenguajes y análisis: Python (Pandas, NumPy, Selenium), SQL / T-SQL, DAX, Power Query, regex.
-- Bases de datos: SQL Server, PostgreSQL, Azure SQL, MySQL.
-- BI y visualización: Power BI, Looker Studio, Tableau.
-- Cloud y datos: GCP, Azure Data Factory, AWS S3/Athena, Linux/systemd; dbt y Databricks (exposición).
-- IA y automatización: Azure OpenAI, LangChain, n8n, Power Automate.
-- Desarrollo: JavaScript, React, APIs REST, Git.
+- Lenguajes y análisis: Python (Pandas, NumPy, PySpark, FastAPI, scikit-learn, openpyxl, Selenium), SQL / T-SQL, DAX, Power Query, regex.
+- Bases de datos: SQL Server, PostgreSQL, Azure SQL, MySQL, Oracle, Snowflake.
+- BI y visualización: Power BI, Qlik Sense, Looker Studio, Tableau (básico), Excel avanzado.
+- ETL y cloud: Azure Data Factory, Airflow, SSIS, Google Cloud (BigQuery, Compute Engine, Cloud SQL), Azure Functions, AWS S3/Athena, Linux (nginx, systemd, SSH); Databricks (exposición).
+- IA y automatización: Claude y Claude Code, Azure OpenAI, LangChain, Prompt Flow, GitHub Copilot, n8n, Make, Power Automate, Power Apps.
+- Desarrollo: JavaScript, React, Node.js, C#/.NET, APIs REST, Git y GitHub, Google Analytics 4.
 
 ## Educación y certificaciones
 - Ingeniería en Sistemas, Universidad Central (en curso, últimos semestres).
