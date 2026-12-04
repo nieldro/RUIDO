@@ -38,7 +38,7 @@ export const en: Dict = {
     ],
     skillsLabel: "Tools by group",
     groups: [
-      { name: "Python", tools: ["Pandas", "NumPy", "Selenium", "regex"] },
+      { name: "Python", tools: ["Pandas", "NumPy", "PySpark", "FastAPI", "scikit-learn", "openpyxl", "Selenium", "regex"] },
       {
         name: "SQL",
         tools: ["SQL / T-SQL", "SQL Server", "Azure SQL", "MySQL", "CTEs", "Stored procedures"],
