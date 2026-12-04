@@ -60,7 +60,7 @@ Restricciones visuales que Daniel declaró como vinculantes (se registran tal cu
 
 ## Evidence on Hand
 
-Daniel entregó el 22-oct-2026 su CV en texto (experiencia con métricas, proyectos, skills, educación, idiomas, contacto), que es la única fuente permitida de hechos del sitio; el contenido vive en los diccionarios del frontend. Muestra como «DANIEL PÁEZ»; logo «ALEJO.DATA». Contacto: dapt.torres@gmail.com · linkedin.com/in/daniel-paez-torres · github.com/nieldro. Idiomas: español nativo, inglés B1.
+Daniel entregó el 22-oct-2026 su CV en texto (experiencia con métricas, proyectos, skills, educación, idiomas, contacto), que es la única fuente permitida de hechos del sitio; el contenido vive en los diccionarios del frontend. Muestra como «DANIEL PÁEZ»; logo «ALEJO.DATA». Contacto: dapt030304@gmail.com · linkedin.com/in/daniel-paez-torres · github.com/nieldro. Idiomas: español nativo, inglés B1.
 
 Ausentes y que no se deben fabricar: el PDF del CV, enlaces a repos o demos de los proyectos, datos reales de la empresa (los gráficos de casos son sintéticos y rotulados), ejemplos reales para los servicios sin evidencia (Shopify, Meta/Google Ads, WhatsApp), el flujo de n8n. Todo lo que falte va como [PLACEHOLDER]. Los precios de servicios son de referencia («desde») y viven en `content/services.json`.
 
