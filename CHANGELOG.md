@@ -2,6 +2,19 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). El proyecto no usa versiones numeradas: se agrupa por fecha.
 
+## 2026-12-04
+
+### Cambiado
+- Contenido (es y en) al día con el CV de 11/2026: bio con casi tres años, últimos semestres de Ingeniería de Sistemas e IA aplicada; stack del hero con IA aplicada.
+- Herramientas: Python suma PySpark, FastAPI, scikit-learn y openpyxl; SQL suma Oracle y Snowflake; BI suma Qlik Sense y Excel avanzado; el grupo PostgreSQL pasa a «ETL y datos» (Airflow, SSIS, APIs REST y XML-RPC); Cloud alineado con el CV (Google Cloud, Azure Functions, nginx); IA suma Claude y Claude Code, Copilot y ChatGPT; «React» pasa a «Desarrollo» (Node.js, C#/.NET, GA4); Automatización suma Make, SharePoint y Apps Script. Sale dbt, que el CV no menciona.
+- VISE: detalle de los 6 frentes de Power BI, de la integración sin API común y de la ejecución diaria con alertas.
+- Formación: ISO/IEC 27001 (certificado previsto 11/2026). Marketeros se cuenta con periodo y resultado. El log del hero suma el −40 % en reportes críticos.
+- SEO: descripción, palabras clave y datos estructurados (Qlik, IA, seguridad, estudios).
+- Contacto: el correo pasa a dapt030304@gmail.com en el sitio, los datos estructurados, SECURITY, PRODUCT y el contexto del chat.
+### Agregado
+- Pruebas de contenido: correo único en ambos idiomas, formato de los periodos, mismos empleos en el mismo orden y herramientas sin repetir ni desbalance entre idiomas.
+- El chat «Pregúntale a mi CV» conoce las habilidades, VISE, Marketeros e ISO 27001 actualizados.
+
 ## 2026-11-20
 
 ### Agregado
