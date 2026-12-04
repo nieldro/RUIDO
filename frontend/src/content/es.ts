@@ -147,8 +147,9 @@ export const es = {
         role: "Analista de Información",
         points: [
           "ETL en Python que consolida Odoo (XML-RPC), MySQL de terceros (túnel SSH) y Google Sheets en PostgreSQL sobre Cloud SQL.",
-          "Power BI para 6 frentes de operación.",
-          "Automatización con systemd y alertas por correo.",
+          "Power BI para 6 frentes de operación, con modelado dimensional y actualización automática, levantando los requerimientos directamente con las áreas.",
+          "Integración de sistemas sin API común: Odoo por XML-RPC, MySQL de terceros por túnel SSH y Google Sheets con cuentas de servicio.",
+          "Ejecución diaria automática en un servidor Linux con systemd, con alertas y envío de indicadores de cumplimiento por correo.",
         ],
         metrics: [
           {
