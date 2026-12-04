@@ -328,7 +328,7 @@ export const en: Dict = {
   senal: {
     title: "Let's talk.",
     place: "Bogotá · remote or hybrid",
-    email: "dapt.torres@gmail.com",
+    email: "dapt030304@gmail.com",
     linkedin: "linkedin.com/in/daniel-paez-torres",
     github: "github.com/nieldro",
     cv: "Download CV (PDF)",
