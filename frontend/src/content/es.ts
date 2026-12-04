@@ -183,6 +183,7 @@ export const es = {
       { k: "Universidad Central", v: "Ingeniería en Sistemas · en curso, últimos semestres" },
       { k: "SENA", v: "Tecnólogo ADSI · 2023" },
       { k: "Google", v: "Data Analytics · 2025" },
+      { k: "Seguridad", v: "ISO/IEC 27001, fundamentos · certificado previsto 11/2026" },
       { k: "En preparación", v: "PL-300 y AWS CLF-C02 · 2026" },
       { k: "Idiomas", v: "Español nativo · inglés B1" },
     ],
