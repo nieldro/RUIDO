@@ -116,7 +116,7 @@ def test_anthropic_http_error_is_502(make_client, net):
 
 def test_cv_context_only_has_provided_facts():
     cv = load_cv_context()
-    for fact in ("dapt.torres@gmail.com", "daniel-paez-torres", "nieldro", "56% al 73%", "92%",
+    for fact in ("dapt030304@gmail.com", "daniel-paez-torres", "nieldro", "56% al 73%", "92%",
                  "Supernumerarios SAS", "SLB Pes Colombia", "Mueblimaquinas", "PL-300", "B1"):
         assert fact in cv
     assert "{" not in SYSTEM_PROMPT.replace("{cv}", "")  # la plantilla solo tiene {cv}

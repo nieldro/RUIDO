@@ -4,7 +4,7 @@ Analista de datos y desarrollador en Bogotá, Colombia. Disponible para trabajo 
 Tiene 3 años de experiencia en ETL/ELT con Python, PostgreSQL, Power BI, cloud (GCP, Azure, AWS) y automatización con IA.
 
 ## Contacto
-- Correo: dapt.torres@gmail.com
+- Correo: dapt030304@gmail.com
 - LinkedIn: linkedin.com/in/daniel-paez-torres
 - GitHub: github.com/nieldro
 
