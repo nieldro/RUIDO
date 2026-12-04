@@ -126,8 +126,9 @@ export const en: Dict = {
         role: "Information Analyst",
         points: [
           "Python ETL that consolidates Odoo (XML-RPC), a third-party MySQL (SSH tunnel) and Google Sheets into PostgreSQL on Cloud SQL.",
-          "Power BI for 6 operating fronts.",
-          "Automation with systemd and email alerts.",
+          "Power BI for 6 operating fronts, with dimensional modeling and automatic refresh, gathering requirements directly with the business areas.",
+          "Integration of systems with no common API: Odoo over XML-RPC, third-party MySQL over an SSH tunnel and Google Sheets with service accounts.",
+          "Daily automatic runs on a Linux server with systemd, with alerts and compliance indicators sent by email.",
         ],
         metrics: [
           {
