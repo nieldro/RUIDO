@@ -66,7 +66,7 @@ export const es = {
       },
       {
         name: "Power BI",
-        tools: ["DAX", "Power Query", "Modelo estrella", "RLS", "Looker Studio", "Tableau"],
+        tools: ["DAX", "Power Query", "Modelo estrella", "RLS", "Qlik Sense", "Looker Studio", "Tableau (básico)", "Excel avanzado"],
       },
       { name: "PostgreSQL", tools: ["Cloud SQL"] },
       {
