@@ -30,6 +30,39 @@ describe("diccionarios es / en", () => {
   });
 });
 
+describe("contacto", () => {
+  it("el correo es el mismo en español e inglés y tiene forma de correo", () => {
+    expect(en.senal.email).toBe(es.senal.email);
+    expect(es.senal.email).toMatch(/^[^@\s]+@[^@\s]+\.[^@\s]+$/);
+  });
+});
+
+describe("historial", () => {
+  const periodo = /^\d{2}\/\d{4} – (\d{2}\/\d{4}|hoy|today)$/;
+
+  it("cada periodo tiene el formato mm/aaaa – mm/aaaa o «hoy»", () => {
+    for (const job of [...es.historial.jobs, ...en.historial.jobs]) {
+      expect(job.period, job.id).toMatch(periodo);
+    }
+  });
+
+  it("cada empleo tiene los mismos id en ambos idiomas y en el mismo orden", () => {
+    expect(en.historial.jobs.map((j) => j.id)).toEqual(es.historial.jobs.map((j) => j.id));
+  });
+});
+
+describe("herramientas", () => {
+  it("no repiten una herramienta dentro de un mismo grupo", () => {
+    for (const dict of [es, en]) {
+      for (const g of dict.limpieza.groups) expect(new Set(g.tools).size, g.name).toBe(g.tools.length);
+    }
+  });
+
+  it("ambos idiomas tienen el mismo número de grupos y de herramientas por grupo", () => {
+    expect(en.limpieza.groups.map((g) => g.tools.length)).toEqual(es.limpieza.groups.map((g) => g.tools.length));
+  });
+});
+
 describe("services.json", () => {
   const groupIds = new Set(services.groups.map((g) => g.id));
 
