@@ -27,6 +27,7 @@ export const en: Dict = {
       "inflated KPI ×2.5 detected",
       "filter eating 92% of the time",
       "automatic matching: 56%...",
+      "slow critical reports −40%",
       "cleaning",
     ],
   },
