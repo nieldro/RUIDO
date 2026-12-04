@@ -26,7 +26,7 @@ export const es = {
   meta: {
     title: "Daniel Páez · Analista de datos y desarrollador",
     description:
-      "Analista de datos y desarrollador en Bogotá. Python, SQL, Power BI y automatización. Saco señal del ruido.",
+      "Analista de datos y desarrollador en Bogotá. Python, SQL, Power BI, ETL en la nube, automatización e IA aplicada. Saco señal del ruido.",
   },
   nav: {
     logo: "ALEJO.DATA",
