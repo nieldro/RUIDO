@@ -58,4 +58,5 @@ Estudia los últimos semestres de Ingeniería de Sistemas y se forma en segurida
 - Ingeniería en Sistemas, Universidad Central (en curso, últimos semestres).
 - Tecnólogo ADSI, SENA (2023).
 - Certificación Google Data Analytics (2025).
+- ISO/IEC 27001 (fundamentos): curso finalizando, certificado previsto 11/2026.
 - PL-300 y AWS CLF-C02: en preparación para 2026.
