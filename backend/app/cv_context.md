@@ -17,8 +17,9 @@ Estudia los últimos semestres de Ingeniería de Sistemas y se forma en segurida
 
 ### VISE — Analista de Información (07/2026 – hoy)
 - ETL en Python que consolida Odoo (XML-RPC), MySQL de terceros (por túnel SSH) y Google Sheets en PostgreSQL sobre Cloud SQL.
-- Power BI para 6 frentes de operación.
-- Automatización con systemd y alertas por correo.
+- Power BI para 6 frentes de operación, con modelado dimensional y actualización automática; levanta los requerimientos directamente con las áreas.
+- Integra sistemas sin API común: Odoo por XML-RPC, MySQL de terceros por túnel SSH y Google Sheets con cuentas de servicio.
+- Ejecución diaria automática en un servidor Linux con systemd, con alertas y envío de indicadores de cumplimiento por correo.
 - Corrigió un indicador de cumplimiento inflado 2,5 veces (llave real del hecho + índice único + advisory lock).
 - Subió la homologación automática del 56% al 73%.
 - Detectó que un filtro consumía el 92% del tiempo de cada vista de un tablero.
