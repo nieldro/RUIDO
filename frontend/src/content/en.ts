@@ -220,7 +220,7 @@ export const en: Dict = {
     freelance: {
       file: "marketeros.freelance",
       title: "Freelance Marketeros",
-      text: "React, Google Analytics and SQL to measure ROI, with Looker Studio.",
+      text: "Two-month project (03/2025 – 05/2025): Google Analytics joined with SQL to measure ROI and traffic by channel, and Looker Studio dashboards to watch campaigns in real time.",
     },
 
   },
