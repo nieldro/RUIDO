@@ -47,7 +47,10 @@ export const en: Dict = {
         name: "Power BI",
         tools: ["DAX", "Power Query", "Star schema", "RLS", "Qlik Sense", "Looker Studio", "Tableau (basic)", "Advanced Excel"],
       },
-      { name: "PostgreSQL", tools: ["Cloud SQL"] },
+      {
+        name: "ETL and data",
+        tools: ["PostgreSQL", "Cloud SQL", "Azure Data Factory", "Airflow", "SSIS", "Dimensional modeling", "REST and XML-RPC APIs"],
+      },
       {
         name: "Cloud",
         tools: [
