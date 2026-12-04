@@ -44,7 +44,7 @@ Estudia los últimos semestres de Ingeniería de Sistemas y se forma en segurida
 ## Proyectos
 - Extractor automatizado de facturas PDF (Python, regex, pdfplumber, openpyxl).
 - Dashboard E-commerce end-to-end (SQL Server, Azure SQL, modelo estrella, 13 KPIs con drill-through).
-- Freelance Marketeros (React, Google Analytics + SQL para ROI, Looker Studio).
+- Freelance Marketeros (03/2025 – 05/2025, proyecto de dos meses): Google Analytics cruzado con SQL para medir ROI y tráfico por canal, y tableros en Looker Studio para monitorear campañas en tiempo real.
 
 ## Habilidades
 - Lenguajes y análisis: Python (Pandas, NumPy, Selenium), SQL / T-SQL, DAX, Power Query, regex.
