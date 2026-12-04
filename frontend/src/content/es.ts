@@ -85,7 +85,7 @@ export const es = {
       },
       {
         name: "Automatización",
-        tools: ["n8n", "Power Automate", "Power Apps", "systemd"],
+        tools: ["n8n", "Make", "Power Automate", "Power Apps", "SharePoint Online", "Google Apps Script"],
       },
       { name: "IA", tools: ["Claude y Claude Code", "Azure OpenAI", "LangChain", "Prompt Flow", "GitHub Copilot", "ChatGPT"] },
       { name: "Desarrollo", tools: ["JavaScript", "React", "Node.js", "C# / .NET", "APIs REST", "Git y GitHub", "Google Analytics 4"] },
