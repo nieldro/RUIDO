@@ -29,7 +29,10 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: "ALEJO.DATA",
   authors: [{ name: "Daniel Páez" }],
-  keywords: ["analista de datos", "BI", "Power BI", "Python", "SQL", "ETL", "automatización", "Bogotá", "freelance"],
+  keywords: [
+    "analista de datos", "analista de BI", "Power BI", "Qlik Sense", "Python", "SQL", "ETL", "PostgreSQL",
+    "Azure", "Google Cloud", "IA aplicada", "automatización", "n8n", "Bogotá", "freelance",
+  ],
   openGraph: {
     type: "website",
     siteName: "ALEJO.DATA",
