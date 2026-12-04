@@ -65,7 +65,7 @@ const PERSON = {
   name: "Daniel Alejandro Páez Torres",
   alternateName: "Alejo",
   jobTitle: "Analista de datos y desarrollador",
-  email: "mailto:dapt.torres@gmail.com",
+  email: "mailto:dapt030304@gmail.com",
   address: { "@type": "PostalAddress", addressLocality: "Bogotá", addressCountry: "CO" },
   knowsLanguage: ["es", "en"],
   knowsAbout: [
