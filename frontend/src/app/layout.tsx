@@ -20,7 +20,7 @@ const jetbrains = JetBrains_Mono({
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const TITLE = "Daniel Páez · Analista de datos y desarrollador";
 const DESCRIPTION =
-  "Analista de datos y desarrollador en Bogotá. Python, SQL, Power BI y automatización. Saco señal del ruido.";
+  "Analista de datos y desarrollador en Bogotá. Python, SQL, Power BI, ETL en la nube, automatización e IA aplicada. Saco señal del ruido.";
 
 export const metadata: Metadata = {
   // Con barra final y URLs relativas ("og.png") para que funcione también bajo una subruta (/RUIDO).
