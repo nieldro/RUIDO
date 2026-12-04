@@ -33,8 +33,8 @@ export const en: Dict = {
   limpieza: {
     title: "I tidy the chaos",
     bio: [
-      "I'm a data analyst and developer based in Bogotá. For three years I've turned messy sources (ERPs, third-party databases, spreadsheets) into models and dashboards an operation can trust.",
-      "I work the data end to end: I extract it with Python, model it in SQL, show it in Power BI and leave it running on its own. I also design and build the interface; this site, with its own backend, is part of the proof.",
+      "I'm a data analyst and developer based in Bogotá. For almost three years I've turned messy sources (ERPs, third-party databases, spreadsheets) into models and dashboards an operation can trust. I'm in the final semesters of a Systems Engineering degree.",
+      "I work the data end to end: I extract it with Python, model it in SQL, show it in Power BI and leave it running on its own on a Linux server. I also apply AI in real projects (a chatbot with Azure OpenAI, Claude and Claude Code) and build the interface; this site, with its own backend, is part of the proof.",
     ],
     skillsLabel: "Tools by group",
     groups: [
