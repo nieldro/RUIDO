@@ -87,7 +87,7 @@ export const es = {
         name: "Automatización",
         tools: ["n8n", "Power Automate", "Power Apps", "systemd"],
       },
-      { name: "IA", tools: ["Azure OpenAI", "LangChain", "Prompt Flow"] },
+      { name: "IA", tools: ["Claude y Claude Code", "Azure OpenAI", "LangChain", "Prompt Flow", "GitHub Copilot", "ChatGPT"] },
       { name: "React", tools: ["JavaScript", "APIs REST", "Git"] },
     ],
   },
