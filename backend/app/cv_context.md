@@ -1,7 +1,8 @@
 # Daniel Alejandro Páez Torres («Alejo»)
 
 Analista de datos y desarrollador en Bogotá, Colombia. Disponible para trabajo remoto o híbrido.
-Tiene 3 años de experiencia en ETL/ELT con Python, PostgreSQL, Power BI, cloud (GCP, Azure, AWS) y automatización con IA.
+Tiene casi 3 años de experiencia en ETL/ELT con Python, PostgreSQL, Power BI, cloud (Google Cloud, Azure, AWS) y automatización con IA.
+Estudia los últimos semestres de Ingeniería de Sistemas y se forma en seguridad de la información (ISO/IEC 27001).
 
 ## Contacto
 - Correo: dapt030304@gmail.com
