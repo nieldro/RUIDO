@@ -59,7 +59,7 @@ export const es = {
     ],
     skillsLabel: "Herramientas por grupo",
     groups: [
-      { name: "Python", tools: ["Pandas", "NumPy", "Selenium", "regex"] },
+      { name: "Python", tools: ["Pandas", "NumPy", "PySpark", "FastAPI", "scikit-learn", "openpyxl", "Selenium", "regex"] },
       {
         name: "SQL",
         tools: ["SQL / T-SQL", "SQL Server", "Azure SQL", "MySQL", "CTEs", "Stored procedures"],
