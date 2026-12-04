@@ -349,7 +349,7 @@ export const es = {
   senal: {
     title: "Hablemos.",
     place: "Bogotá · remoto o híbrido",
-    email: "dapt.torres@gmail.com",
+    email: "dapt030304@gmail.com",
     linkedin: "linkedin.com/in/daniel-paez-torres",
     github: "github.com/nieldro",
     cv: "Descargar CV en PDF",
