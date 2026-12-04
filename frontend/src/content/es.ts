@@ -75,11 +75,12 @@ export const es = {
       {
         name: "Cloud",
         tools: [
-          "GCP",
-          "Azure Data Factory",
+          "Google Cloud (BigQuery, Compute Engine)",
+          "Azure Functions",
           "AWS S3 / Athena",
-          "Linux / systemd",
-          "dbt y Databricks (exposición)",
+          "Linux, nginx y SSH",
+          "systemd",
+          "Databricks (exposición)",
         ],
       },
       {
