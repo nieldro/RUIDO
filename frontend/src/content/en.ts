@@ -54,11 +54,12 @@ export const en: Dict = {
       {
         name: "Cloud",
         tools: [
-          "GCP",
-          "Azure Data Factory",
+          "Google Cloud (BigQuery, Compute Engine)",
+          "Azure Functions",
           "AWS S3 / Athena",
-          "Linux / systemd",
-          "dbt and Databricks (exposure)",
+          "Linux, nginx and SSH",
+          "systemd",
+          "Databricks (exposure)",
         ],
       },
       {
