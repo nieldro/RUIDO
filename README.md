@@ -58,7 +58,7 @@ Sin `NEXT_PUBLIC_API_URL` el sitio funciona igual: el panel, el log y el chat mu
 
 ```bash
 cd frontend && npm run lint && npm run typecheck && npm test   # 21 pruebas con Vitest
-cd backend && python -m pytest                                  # 86 pruebas
+cd backend && python -m pytest                                  # 96 pruebas
 ```
 
 El CI corre lo mismo en cada push. Más detalle en [`docs/arquitectura.md`](docs/arquitectura.md), [`docs/despliegue.md`](docs/despliegue.md), [`docs/despliegue-servidor-propio.md`](docs/despliegue-servidor-propio.md) (con las plantillas de [`deploy/`](deploy/README.md)) y [`CONTRIBUTING.md`](CONTRIBUTING.md).
