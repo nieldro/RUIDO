@@ -7,6 +7,11 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 ### Agregado
 - Sección «Otros proyectos» dentro de Modelo (es y en): Brío, ParkSpotter, FlexFitness (Cuerpix), el portafolio de Michelle y Red de Cuidadores, cada uno con su stack real y enlace al repo cuando es público.
 
+### Corregido
+- README: el conteo de pruebas estaba desactualizado (13 → 21 en el frontend, 86 → 96 en el backend).
+- Dependencias del frontend: Next.js 16.4.2 → 16.5.1 y `eslint-config-next` a la par (vulnerabilidad moderada reportada por `npm audit`); `npm audit fix` resuelve además `cross-spawn` y `minimatch`.
+- Dependencias del backend: `opentelemetry-api` fijado en 1.45.2 (CVE-2026-126360, dependencia transitiva de FastAPI).
+
 ## 2026-12-04
 
 ### Cambiado
