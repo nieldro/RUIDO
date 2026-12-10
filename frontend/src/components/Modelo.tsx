@@ -441,12 +441,29 @@ export function Modelo() {
           </Card>
         </div>
 
-        <div className="mt-8 flex flex-col gap-1 border-t border-line pt-6 text-sm sm:flex-row sm:items-baseline sm:gap-6">
-          <p className="text-mute">{m.freelance.file}</p>
-          <p className="text-fg">{m.freelance.title}</p>
-          <p className="text-fg2">{m.freelance.text}</p>
+        <div className="mt-14 border-t border-line pt-8 sm:mt-20">
+          <h3 className="text-sm text-mute">{m.othersTitle}</h3>
+          <ul className="mt-4 divide-y divide-line2 border-y border-line2">
+            {m.others.map((p) => (
+              <li
+                key={p.id}
+                className="flex flex-col gap-1 py-4 text-sm sm:flex-row sm:items-baseline sm:gap-6"
+              >
+                <p className="shrink-0 text-mute sm:w-40">{p.file}</p>
+                <p className="shrink-0 text-fg sm:w-56">
+                  {p.url ? (
+                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="hover:text-acid">
+                      {p.title}
+                    </a>
+                  ) : (
+                    p.title
+                  )}
+                </p>
+                <p className="text-fg2">{p.text}</p>
+              </li>
+            ))}
+          </ul>
         </div>
-
       </div>
     </section>
   );
