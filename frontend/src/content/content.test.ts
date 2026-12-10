@@ -51,6 +51,23 @@ describe("historial", () => {
   });
 });
 
+describe("otros proyectos", () => {
+  it("cada proyecto tiene el mismo id en ambos idiomas y en el mismo orden", () => {
+    expect(en.modelo.others.map((p) => p.id)).toEqual(es.modelo.others.map((p) => p.id));
+  });
+
+  it("los id no se repiten", () => {
+    const ids = es.modelo.others.map((p) => p.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("si hay url, es https", () => {
+    for (const p of [...es.modelo.others, ...en.modelo.others]) {
+      if (p.url) expect(p.url, p.id).toMatch(/^https:\/\//);
+    }
+  });
+});
+
 describe("herramientas", () => {
   it("no repiten una herramienta dentro de un mismo grupo", () => {
     for (const dict of [es, en]) {
