@@ -11,6 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 - README: el conteo de pruebas estaba desactualizado (13 → 21 en el frontend, 86 → 96 en el backend).
 - Dependencias del frontend: Next.js 16.4.2 → 16.5.1 y `eslint-config-next` a la par (vulnerabilidad moderada reportada por `npm audit`); `npm audit fix` resuelve además `cross-spawn` y `minimatch`.
 - Dependencias del backend: `opentelemetry-api` fijado en 1.45.2 (CVE-2026-126360, dependencia transitiva de FastAPI).
+- Dependencias del frontend: Vitest 3.2.7 → 5.1.2 (las vulnerabilidades críticas restantes, en `tinypool` y `@vitest/mocker`); `@types/node` sube a `^24` porque Vitest 5 lo exige. `npm audit` queda en 0 vulnerabilidades.
 
 ## 2026-12-04
 
