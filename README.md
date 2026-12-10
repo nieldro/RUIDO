@@ -57,7 +57,7 @@ Sin `NEXT_PUBLIC_API_URL` el sitio funciona igual: el panel, el log y el chat mu
 ### Comprobaciones
 
 ```bash
-cd frontend && npm run lint && npm run typecheck && npm test   # 13 pruebas con Vitest
+cd frontend && npm run lint && npm run typecheck && npm test   # 21 pruebas con Vitest
 cd backend && python -m pytest                                  # 86 pruebas
 ```
 
