@@ -1,5 +1,5 @@
 // English dictionary. Same shape as es.ts (Dict). Facts come only from Daniel's CV.
-import { DB_NAME, type Dict, type Job } from "./es";
+import { DB_NAME, type Dict, type Job, type OtherProject } from "./es";
 
 export const en: Dict = {
   meta: {
@@ -218,12 +218,50 @@ export const en: Dict = {
         kpis: "13 KPIs · drill-through",
       },
     },
-    freelance: {
-      file: "marketeros.freelance",
-      title: "Freelance Marketeros",
-      text: "Two-month project (03/2025 – 05/2025): Google Analytics joined with SQL to measure ROI and traffic by channel, and Looker Studio dashboards to watch campaigns in real time.",
-    },
-
+    othersTitle: "Other projects",
+    others: <OtherProject[]>[
+      {
+        id: "marketeros",
+        file: "marketeros.freelance",
+        title: "Freelance Marketeros",
+        text: "Two-month project (03/2025 – 05/2025): Google Analytics joined with SQL to measure ROI and traffic by channel, and Looker Studio dashboards to watch campaigns in real time.",
+      },
+      {
+        id: "brio",
+        file: "brio.app",
+        title: "Brío",
+        text: "Mobile habit and workout app with an AI coach (React Native + Expo + Supabase), with an offline mode.",
+        url: "https://github.com/nieldro/brio",
+      },
+      {
+        id: "parkspotter",
+        file: "parkspotter.pwa",
+        title: "ParkSpotter",
+        text: "PWA for renting out unused garages as parking spots in Bogotá (academic project); 73 automated tests cover overlapping bookings.",
+        url: "https://github.com/nieldro/parkspotter",
+      },
+      {
+        id: "flexfitness",
+        file: "flexfitness.gym",
+        title: "FlexFitness (Cuerpix)",
+        text: "Gym PWA for a real client: check-ins, streaks, routines and InBody tracking, built with Next.js, NestJS and Prisma.",
+        url: "https://github.com/nieldro/FlexFitness",
+      },
+      {
+        id: "michelle",
+        file: "michelle.folio",
+        title: "Michelle's Portfolio",
+        text: "Redesign of designer Laura Michelle Herrera's portfolio, using the real pieces from her catalog, no filler projects.",
+        url: "https://github.com/nieldro/Portafolio-Mitch",
+      },
+      {
+        id: "cuidadores",
+        file: "cuidadores.app",
+        title: "Red de Cuidadores",
+        text: "Platform to find trusted pet caregivers; a 5-person team project where I built the account module.",
+        url: "https://github.com/laurachica282/red-cuidadores",
+      },
+    ],
   },
   archivo: {
     title: "Living archive",
