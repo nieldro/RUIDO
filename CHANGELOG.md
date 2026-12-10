@@ -2,6 +2,11 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). El proyecto no usa versiones numeradas: se agrupa por fecha.
 
+## 2026-12-10
+
+### Agregado
+- Sección «Otros proyectos» dentro de Modelo (es y en): Brío, ParkSpotter, FlexFitness (Cuerpix), el portafolio de Michelle y Red de Cuidadores, cada uno con su stack real y enlace al repo cuando es público.
+
 ## 2026-12-04
 
 ### Cambiado
