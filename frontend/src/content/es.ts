@@ -20,6 +20,14 @@ export type Job = {
   metrics: Metric[];
 };
 
+export type OtherProject = {
+  id: string;
+  file: string;
+  title: string;
+  text: string;
+  url?: string;
+};
+
 export const DB_NAME = process.env.NEXT_PUBLIC_DB_NAME ?? "PostgreSQL";
 
 export const es = {
@@ -239,12 +247,50 @@ export const es = {
         kpis: "13 KPIs · drill-through",
       },
     },
-    freelance: {
-      file: "marketeros.freelance",
-      title: "Freelance Marketeros",
-      text: "Proyecto de dos meses (03/2025 – 05/2025): cruce de Google Analytics con SQL para medir el ROI y el tráfico por canal, y tableros en Looker Studio para vigilar las campañas en tiempo real.",
-    },
-
+    othersTitle: "Otros proyectos",
+    others: <OtherProject[]>[
+      {
+        id: "marketeros",
+        file: "marketeros.freelance",
+        title: "Freelance Marketeros",
+        text: "Proyecto de dos meses (03/2025 – 05/2025): cruce de Google Analytics con SQL para medir el ROI y el tráfico por canal, y tableros en Looker Studio para vigilar las campañas en tiempo real.",
+      },
+      {
+        id: "brio",
+        file: "brio.app",
+        title: "Brío",
+        text: "App móvil de hábitos y entrenamiento con un coach de IA (React Native + Expo + Supabase), con modo sin conexión.",
+        url: "https://github.com/nieldro/brio",
+      },
+      {
+        id: "parkspotter",
+        file: "parkspotter.pwa",
+        title: "ParkSpotter",
+        text: "PWA para alquilar garajes en desuso como parqueadero en Bogotá (proyecto académico); 73 pruebas automatizadas cubren reservas simultáneas.",
+        url: "https://github.com/nieldro/parkspotter",
+      },
+      {
+        id: "flexfitness",
+        file: "flexfitness.gym",
+        title: "FlexFitness (Cuerpix)",
+        text: "PWA de gimnasio para un cliente real: check-ins, rachas, rutinas e InBody, con Next.js, NestJS y Prisma.",
+        url: "https://github.com/nieldro/FlexFitness",
+      },
+      {
+        id: "michelle",
+        file: "michelle.folio",
+        title: "Portafolio de Michelle",
+        text: "Rediseño del portafolio de la diseñadora Laura Michelle Herrera, con las piezas reales de su catálogo, sin proyectos de relleno.",
+        url: "https://github.com/nieldro/Portafolio-Mitch",
+      },
+      {
+        id: "cuidadores",
+        file: "cuidadores.app",
+        title: "Red de Cuidadores",
+        text: "Plataforma para encontrar cuidadores de mascotas de confianza; proyecto de equipo (5 personas) en el que hice el módulo de cuenta.",
+        url: "https://github.com/laurachica282/red-cuidadores",
+      },
+    ],
   },
   archivo: {
     title: "Archivo vivo",
