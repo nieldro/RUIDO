@@ -274,7 +274,7 @@ export const es = {
         file: "flexfitness.gym",
         title: "FlexFitness (Cuerpix)",
         text: "PWA de gimnasio para un cliente real: check-ins, rachas, rutinas e InBody, con Next.js, NestJS y Prisma.",
-        url: "https://github.com/nieldro/FlexFitness",
+        url: "https://web-blue-two-36.vercel.app",
       },
       {
         id: "michelle",
