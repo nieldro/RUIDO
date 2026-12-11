@@ -266,13 +266,6 @@ export const en: Dict = {
         image: "/img/otros/michelle.jpg",
       },
       {
-        id: "cuidadores",
-        file: "cuidadores.app",
-        title: "Red de Cuidadores",
-        text: "Platform to find trusted pet caregivers; a 5-person team project where I built the account module.",
-        url: "https://github.com/laurachica282/red-cuidadores",
-      },
-      {
         id: "plataclara",
         file: "plata-clara.app",
         title: "Plata Clara",

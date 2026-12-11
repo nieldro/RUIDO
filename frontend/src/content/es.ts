@@ -296,13 +296,6 @@ export const es = {
         image: "/img/otros/michelle.jpg",
       },
       {
-        id: "cuidadores",
-        file: "cuidadores.app",
-        title: "Red de Cuidadores",
-        text: "Plataforma para encontrar cuidadores de mascotas de confianza; proyecto de equipo (5 personas) en el que hice el módulo de cuenta.",
-        url: "https://github.com/laurachica282/red-cuidadores",
-      },
-      {
         id: "plataclara",
         file: "plata-clara.app",
         title: "Plata Clara",
