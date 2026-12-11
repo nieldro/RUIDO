@@ -441,27 +441,40 @@ export function Modelo() {
           </Card>
         </div>
 
-        <div className="mt-14 border-t border-line pt-8 sm:mt-20">
-          <h3 className="text-sm text-mute">{m.othersTitle}</h3>
-          <ul className="mt-4 divide-y divide-line2 border-y border-line2">
-            {m.others.map((p) => (
-              <li
-                key={p.id}
-                className="flex flex-col gap-1 py-4 text-sm sm:flex-row sm:items-baseline sm:gap-6"
-              >
-                <p className="shrink-0 text-mute sm:w-40">{p.file}</p>
-                <p className="shrink-0 text-fg sm:w-56">
-                  {p.url ? (
-                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="hover:text-acid">
-                      {p.title}
-                    </a>
-                  ) : (
-                    p.title
-                  )}
-                </p>
-                <p className="text-fg2">{p.text}</p>
-              </li>
-            ))}
+        <div id="otros-proyectos" className="mt-14 scroll-mt-20 border-t border-line pt-8 sm:mt-20">
+          <h3 className="display text-[clamp(1.5rem,2.6vw,2.25rem)]">{m.othersTitle}</h3>
+          <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {m.others.map((p) => {
+              const Wrapper = p.url ? "a" : "div";
+              const linkProps = p.url ? { href: p.url, target: "_blank", rel: "noopener noreferrer" } : {};
+              return (
+                <li key={p.id}>
+                  <Wrapper
+                    {...linkProps}
+                    className={`group flex h-full flex-col border border-line2 bg-surface ${p.url ? "hover:border-acid" : ""}`}
+                  >
+                    <div className="flex items-center justify-between gap-4 border-b border-line2 bg-bg px-4 py-2 text-xs">
+                      <p className="min-w-0 truncate text-fg2">{p.file}</p>
+                    </div>
+                    {p.image && (
+                      <div className="aspect-video w-full overflow-hidden border-b border-line2 bg-bg">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={p.image}
+                          alt={p.title}
+                          loading="lazy"
+                          className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                        />
+                      </div>
+                    )}
+                    <div className="flex flex-1 flex-col gap-2 p-5">
+                      <h4 className="display text-lg group-hover:text-acid">{p.title}</h4>
+                      <p className="text-sm text-fg2">{p.text}</p>
+                    </div>
+                  </Wrapper>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </div>

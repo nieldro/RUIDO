@@ -26,6 +26,7 @@ export type OtherProject = {
   title: string;
   text: string;
   url?: string;
+  image?: string;
 };
 
 export const DB_NAME = process.env.NEXT_PUBLIC_DB_NAME ?? "PostgreSQL";
@@ -43,7 +44,7 @@ export const es = {
     langLabel: "Idioma",
     noiseAria: "Nivel de ruido de la página",
     sections: ["Ruido", "Limpieza", "Historial", "Modelo", "Archivo", "Pipeline", "Servicios", "Señal"],
-    links: { services: "Servicios", contact: "Contacto" },
+    links: { projects: "Otros proyectos", services: "Servicios", contact: "Contacto" },
   },
   hero: {
     name: "DANIEL PÁEZ",
@@ -275,13 +276,15 @@ export const es = {
         title: "FlexFitness (Cuerpix)",
         text: "PWA de gimnasio para un cliente real: check-ins, rachas, rutinas e InBody, con Next.js, NestJS y Prisma.",
         url: "https://flexfitness-web.onrender.com",
+        image: "/img/otros/flexfitness.jpg",
       },
       {
         id: "michelle",
         file: "michelle.folio",
         title: "Portafolio de Michelle",
         text: "Rediseño del portafolio de la diseñadora Laura Michelle Herrera, con las piezas reales de su catálogo, sin proyectos de relleno.",
-        url: "https://github.com/nieldro/Portafolio-Mitch",
+        url: "https://portafolio-michelle-two.vercel.app",
+        image: "/img/otros/michelle.jpg",
       },
       {
         id: "cuidadores",
@@ -295,7 +298,8 @@ export const es = {
         file: "plata-clara.app",
         title: "Plata Clara",
         text: "App de finanzas personales: cuentas, tarjetas de crédito y créditos con proyección de intereses, presupuestos y metas de ahorro. React + Vite, FastAPI y PostgreSQL, con más de 400 pruebas automatizadas.",
-        url: "https://github.com/nieldro/Plata-Clara",
+        url: "https://plata-clara.onrender.com",
+        image: "/img/otros/plataclara.jpg",
       },
     ],
   },

@@ -57,6 +57,9 @@ export function Header() {
         <div className="flex items-center gap-4 sm:gap-8">
           {/* Atajos para quien llega por trabajo o por una vacante; en móvil quedan en el hero. */}
           <nav aria-label={t.nav.logo} className="hidden items-center gap-6 sm:flex">
+            <a href="#otros-proyectos" className={`no-underline hover:underline ${muted} hover:text-current`}>
+              {t.nav.links.projects}
+            </a>
             <a href="#servicios" className={`no-underline hover:underline ${muted} hover:text-current`}>
               {t.nav.links.services}
             </a>
