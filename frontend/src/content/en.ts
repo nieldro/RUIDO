@@ -245,7 +245,7 @@ export const en: Dict = {
         file: "flexfitness.gym",
         title: "FlexFitness (Cuerpix)",
         text: "Gym PWA for a real client: check-ins, streaks, routines and InBody tracking, built with Next.js, NestJS and Prisma.",
-        url: "https://web-blue-two-36.vercel.app",
+        url: "https://flexfitness-web.onrender.com",
       },
       {
         id: "michelle",
