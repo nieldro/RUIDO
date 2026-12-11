@@ -290,6 +290,13 @@ export const es = {
         text: "Plataforma para encontrar cuidadores de mascotas de confianza; proyecto de equipo (5 personas) en el que hice el módulo de cuenta.",
         url: "https://github.com/laurachica282/red-cuidadores",
       },
+      {
+        id: "plataclara",
+        file: "plata-clara.app",
+        title: "Plata Clara",
+        text: "App de finanzas personales: cuentas, tarjetas de crédito y créditos con proyección de intereses, presupuestos y metas de ahorro. React + Vite, FastAPI y PostgreSQL, con más de 400 pruebas automatizadas.",
+        url: "https://github.com/nieldro/Plata-Clara",
+      },
     ],
   },
   archivo: {

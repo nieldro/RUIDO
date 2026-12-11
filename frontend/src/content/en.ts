@@ -261,6 +261,13 @@ export const en: Dict = {
         text: "Platform to find trusted pet caregivers; a 5-person team project where I built the account module.",
         url: "https://github.com/laurachica282/red-cuidadores",
       },
+      {
+        id: "plataclara",
+        file: "plata-clara.app",
+        title: "Plata Clara",
+        text: "Personal finance app: accounts, credit cards and loans with interest projections, budgets and savings goals. React + Vite, FastAPI and PostgreSQL, with 400+ automated tests.",
+        url: "https://github.com/nieldro/Plata-Clara",
+      },
     ],
   },
   archivo: {
