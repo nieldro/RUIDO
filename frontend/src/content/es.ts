@@ -268,8 +268,9 @@ export const es = {
         id: "parkspotter",
         file: "parkspotter.pwa",
         title: "ParkSpotter",
-        text: "PWA para alquilar garajes en desuso como parqueadero en Bogotá (proyecto académico); 73 pruebas automatizadas cubren reservas simultáneas. En despliegue.",
-        url: "https://github.com/nieldro/parkspotter",
+        text: "PWA para alquilar garajes en desuso como parqueadero en Bogotá (proyecto académico); 73 pruebas automatizadas cubren reservas simultáneas.",
+        url: "https://parkspotter-jpjs.onrender.com",
+        image: "/img/otros/parkspotter.jpg",
       },
       {
         id: "optisain",

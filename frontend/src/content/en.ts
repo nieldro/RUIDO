@@ -238,8 +238,9 @@ export const en: Dict = {
         id: "parkspotter",
         file: "parkspotter.pwa",
         title: "ParkSpotter",
-        text: "PWA for renting out unused garages as parking spots in Bogotá (academic project); 73 automated tests cover overlapping bookings. Deployment in progress.",
-        url: "https://github.com/nieldro/parkspotter",
+        text: "PWA for renting out unused garages as parking spots in Bogotá (academic project); 73 automated tests cover overlapping bookings.",
+        url: "https://parkspotter-jpjs.onrender.com",
+        image: "/img/otros/parkspotter.jpg",
       },
       {
         id: "optisain",
